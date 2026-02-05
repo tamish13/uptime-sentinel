@@ -1,0 +1,13 @@
+{
+  "name": "uptime-sentinel",
+  "version": "1.0.0",
+  "dependencies": {
+    "express": "^4.17.1",
+    "node-cron": "^3.0.0",
+    "axios": "^0.21.1",
+    "winston": "^3.6.0"
+  },
+  "scripts": {
+    "start": "node api/index.js"
+  }
+}

@@ -1,0 +1,50 @@
+
+   <!DOCTYPE html>
+   <html lang='en'>
+   <head>
+      <meta charset='UTF-8'>
+      <meta name='viewport' content='width=device-width, initial-scale=1.0'>
+      <title>UptimeSentinel</title>
+      <link rel='stylesheet' href='styles.css'>
+   </head>
+   <body>
+      <header>
+         <nav>
+            <ul>
+               <li><a href='#'>Dashboard</a></li>
+               <li><a href='#'>Logs</a></li>
+            </ul>
+         </nav>
+      </header>
+      <main>
+         <section>
+            <h2>Uptime</h2>
+            <table>
+               <thead>
+                  <tr>
+                     <th>Environment</th>
+                     <th>Uptime</th>
+                  </tr>
+               </thead>
+               <tbody id='uptime-table-body'>
+               </tbody>
+            </table>
+         </section>
+         <section>
+            <h2>Cron Jobs</h2>
+            <table>
+               <thead>
+                  <tr>
+                     <th>Job Name</th>
+                     <th>Job Expression</th>
+                  </tr>
+               </thead>
+               <tbody id='cron-jobs-table-body'>
+               </tbody>
+            </table>
+         </section>
+      </main>
+      <script src='script.js'></script>
+   </body>
+   </html>
+   
